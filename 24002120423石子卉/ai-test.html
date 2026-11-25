@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<!-- 石子卉24002120423 2026-11-25 GLM-5.3-Flash AI能力测试结果展示页：AI对话/知识库问答/图像识别/语音识别四项实测截图 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 能力测试结果 · 石子卉24002120423</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      background: linear-gradient(160deg, #0b1029 0%, #131b3f 55%, #1a2352 100%);
+      color: #e8ecf8;
+      padding: 48px 16px 60px;
+    }
+    .szh_wrap { max-width: 980px; margin: 0 auto; }
+    .szh_head { text-align: center; margin-bottom: 8px; }
+    .szh_head h1 { font-size: 34px; letter-spacing: 6px; }
+    .szh_head p { color: #9fb0d8; font-size: 14px; margin-top: 10px; }
+    .szh_statline {
+      text-align: center; margin: 18px 0 34px; font-size: 13px; color: #7fe3a4;
+    }
+    .szh_statline .szh_pill {
+      display: inline-block; margin: 0 6px; padding: 5px 14px;
+      background: rgba(127, 227, 164, .12); border: 1px solid rgba(127, 227, 164, .4);
+      border-radius: 999px;
+    }
+    /* 实现测试结果卡片的卡片外观与深色悬浮效果 */
+    .szh_case {
+      background: rgba(255, 255, 255, .045);
+      border: 1px solid rgba(140, 160, 220, .22);
+      border-radius: 18px;
+      padding: 26px 26px 22px;
+      margin-bottom: 34px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, .35);
+    }
+    .szh_case_top { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 6px; }
+    .szh_case_top .szh_no {
+      width: 34px; height: 34px; border-radius: 10px; flex: none;
+      background: linear-gradient(135deg, #4f7cff, #7a5cff);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: bold; font-size: 16px;
+    }
+    .szh_case_top h2 { font-size: 20px; }
+    .szh_tag {
+      font-size: 12px; padding: 4px 12px; border-radius: 999px;
+      background: rgba(79, 124, 255, .16); border: 1px solid rgba(79, 124, 255, .45); color: #9db9ff;
+    }
+    .szh_case_sub { font-size: 13px; color: #9fb0d8; margin-bottom: 16px; }
+    /* 实现截图自适应缩放并保留点击放大查看 */
+    .szh_shot {
+      display: block; width: 100%; border-radius: 12px;
+      border: 1px solid rgba(140, 160, 220, .25); cursor: zoom-in;
+    }
+    .szh_points { list-style: none; margin-top: 14px; }
+    .szh_points li { font-size: 13.5px; color: #c6d2ee; padding: 5px 0 5px 18px; position: relative; }
+    .szh_points li::before {
+      content: ""; position: absolute; left: 2px; top: 12px;
+      width: 7px; height: 7px; border-radius: 50%;
+      background: #ffd479;
+    }
+    .szh_points b { color: #ffd479; font-weight: normal; }
+    /* 实现点击截图后的全屏放大预览层 */
+    .szh_lightbox {
+      position: fixed; inset: 0; z-index: 50;
+      background: rgba(5, 8, 20, .92);
+      display: none; align-items: center; justify-content: center; padding: 24px;
+    }
+    .szh_lightbox.szh_open { display: flex; }
+    .szh_lightbox img {
+      max-width: 100%; max-height: 92vh; border-radius: 10px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, .6); cursor: zoom-out;
+    }
+    .szh_back { display: block; text-align: center; margin-top: 10px; font-size: 14px; color: #ffd479; text-decoration: none; }
+    .szh_back:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="szh_wrap">
+    <div class="szh_head">
+      <h1>AI 能力测试结果</h1>
+      <p>中华美食街大模型应用 · 四项能力实测记录（端口 8423 本地服务）</p>
+    </div>
+
+    <div class="szh_statline">
+      <span class="szh_pill">AI 对话 ✓</span>
+      <span class="szh_pill">知识库问答 ✓</span>
+      <span class="szh_pill">图像识别 ✓</span>
+      <span class="szh_pill">语音识别 ✓</span>
+      <span style="color:#9fb0d8;margin-left:8px">4 / 4 全部通过</span>
+    </div>
+
+    <!-- ① AI 对话 -->
+    <section class="szh_case">
+      <div class="szh_case_top">
+        <span class="szh_no">1</span>
+        <h2>AI 对话 · 在线客服</h2>
+        <span class="szh_tag">POST /api/ai/chat</span>
+        <span class="szh_tag">chat.html</span>
+      </div>
+      <p class="szh_case_sub">中华美食街客服小美，仅解答营业时间 / 招牌菜 / 配送范围</p>
+      <img class="szh_shot" src="img/szh_ai_chat.png" alt="AI 对话测试结果截图">
+      <ul class="szh_points">
+        <li>请求体 <b>{"szh_messages":[...], "szh_provider":"siliconflow|qiniu"}</b>，Key 不出后端，下拉框可实时切换服务商</li>
+        <li>实测提问「你几点营业」→ 正确回答周一至周五 10:00-21:30、周六周日 9:00-22:00、法定假日 10:00-20:00</li>
+        <li>超出范围的提问会礼貌引导留言，角色约束生效</li>
+      </ul>
+    </section>
+
+    <!-- ② 知识库问答 -->
+    <section class="szh_case">
+      <div class="szh_case_top">
+        <span class="szh_no">2</span>
+        <h2>知识库问答（RAG）</h2>
+        <span class="szh_tag">POST /api/kb/ask</span>
+        <span class="szh_tag">kb.html</span>
+      </div>
+      <p class="szh_case_sub">上传本地文件解析入库，回答只依据知识库内容</p>
+      <img class="szh_shot" src="img/szh_kb_qa.png" alt="知识库问答测试结果截图">
+      <ul class="szh_points">
+        <li>四接口齐备：<b>upload</b> multipart 解析分块入库、<b>files</b> 列表、<b>DELETE</b> 删文件及全部分块、<b>ask</b> 检索 Top3 分块交给大模型</li>
+        <li>实测上传「光集市交易规则.docx（3.2KB / 3 分块）」「美食街服务手册.txt（2.4KB / 6 分块）」均成功解析入库</li>
+        <li>支持 txt / md / pdf / doc / docx / ppt / pptx，单文件 ≤ 10MB</li>
+      </ul>
+    </section>
+
+    <!-- ③ 图像识别 -->
+    <section class="szh_case">
+      <div class="szh_case_top">
+        <span class="szh_no">3</span>
+        <h2>图像识别</h2>
+        <span class="szh_tag">POST /api/vision/describe</span>
+        <span class="szh_tag">image.html</span>
+      </div>
+      <p class="szh_case_sub">上传图片转 base64 调用视觉大模型生成中文描述</p>
+      <img class="szh_shot" src="img/szh_image_rec.png" alt="图像识别测试结果截图">
+      <ul class="szh_points">
+        <li>模型 <b>Qwen/Qwen3-VL-8B-Instruct</b>，支持 jpg / png / gif / webp / bmp ≤ 8MB</li>
+        <li>实测识别海边人像照片：准确描述人物动作、手部细节、背景蓝天大海，并推断出「小红书分享个人写真」的场景用途</li>
+        <li>页面左侧图片预览、右侧识别结果，状态行显示「识别成功（模型名）」</li>
+      </ul>
+    </section>
+
+    <!-- ④ 语音识别 -->
+    <section class="szh_case">
+      <div class="szh_case_top">
+        <span class="szh_no">4</span>
+        <h2>语音识别（ASR）</h2>
+        <span class="szh_tag">POST /api/asr/recognize</span>
+        <span class="szh_tag">audio.html</span>
+      </div>
+      <p class="szh_case_sub">麦克风录音或上传音频文件，ASR 大模型转成文字</p>
+      <img class="szh_shot" src="img/szh_speech_rec.png" alt="语音识别测试结果截图">
+      <ul class="szh_points">
+        <li>主用七牛 <b>Qwen-Audio-3.0-ASR-Flash</b>，不可用时自动降级硅基流动 Qwen3-ASR-1.7B</li>
+        <li>实测录音文件识别成功（siliconflow/Qwen/Qwen3-ASR-1.7B），页面带音频播放器与识别结果区</li>
+        <li>支持 wav / mp3 / m4a / aac / flac / opus / ogg / webm ≤ 15MB，Key 不出后端</li>
+      </ul>
+    </section>
+
+    <a class="szh_back" href="index.html">← 返回课堂实践中心</a>
+  </div>
+
+  <div class="szh_lightbox" id="szhLightbox">
+    <img id="szhLightboxImg" src="" alt="截图放大预览">
+  </div>
+
+  <script>
+    // 实现点击截图放大预览，点击放大层任意位置关闭
+    (function () {
+      var szhBox = document.getElementById("szhLightbox");
+      var szhBoxImg = document.getElementById("szhLightboxImg");
+      var szhShots = document.querySelectorAll(".szh_shot");
+      for (var i = 0; i < szhShots.length; i++) {
+        szhShots[i].addEventListener("click", function () {
+          szhBoxImg.src = this.src;
+          szhBox.classList.add("szh_open");
+        });
+      }
+      szhBox.addEventListener("click", function () {
+        szhBox.classList.remove("szh_open");
+      });
+    })();
+  </script>
+</body>
+</html>
