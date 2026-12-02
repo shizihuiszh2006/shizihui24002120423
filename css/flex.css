@@ -15,7 +15,7 @@ ul{
 }
 
 .page-header{
-    background: linear-gradient(135deg,rgb(56, 43, 130), lightgreen,rgb(65, 65, 5));
+    background: linear-gradient(135deg,lightblue, lightgreen,lightyellow);
     color:white;
     padding:20px 40px;
     text-align:center;
